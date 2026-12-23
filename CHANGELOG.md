@@ -8,6 +8,7 @@
 ### [Список релизов](https://github.com/keepers-team/webtlo/releases)
 
 ---
+### [4.7.1] - 2026-12-23
 ### [4.7.0] - 2026-11-04
 - Добавлены новые варианты создания подкаталогов для раздач
 - Добавлена возможность переноса содержимого раздач по пути из настроек
@@ -225,6 +226,7 @@
 - Начало ведения истории
 - Стабильная версия
 
+[4.7.1]: https://github.com/keepers-team/webtlo/compare/4.7.0...4.7.1
 [4.7.0]: https://github.com/keepers-team/webtlo/compare/4.6.2...4.7.0
 [4.6.2]: https://github.com/keepers-team/webtlo/compare/4.6.1...4.6.2
 [4.6.1]: https://github.com/keepers-team/webtlo/compare/4.6.0...4.6.1
